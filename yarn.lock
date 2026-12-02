@@ -630,6 +630,11 @@ stentor-constants@1.57.115:
   resolved "https://registry.yarnpkg.com/stentor-constants/-/stentor-constants-1.57.115.tgz#a2507a7b27d96fac349e3886168446c49a142c0f"
   integrity sha512-IYqL56PXdXC/sFCO/1Io/VGYT8KsIIvfN3XVdlm8oajZJJ6NGS0FHpwAzjMgiIlazsNvhlPjrorah8aUAWKPqg==
 
+stentor-constants@1.74.13:
+  version "1.74.13"
+  resolved "https://registry.yarnpkg.com/stentor-constants/-/stentor-constants-1.74.13.tgz#d9aad21be17eef67276d86f233b5dad4cbe37ea8"
+  integrity sha512-PONvkJUYBNMbHbw9OLSZSsyWRkNDNoSPOszgG9OV9FKqxj8sUK6RXzXz4+zLkc4vJ9pmIhYGlq465bfPKileXA==
+
 stentor-guards@1.57.115:
   version "1.57.115"
   resolved "https://registry.yarnpkg.com/stentor-guards/-/stentor-guards-1.57.115.tgz#7061cafa7c074ac99d9bee728135709905b97980"
